@@ -1,8 +1,8 @@
 {
-  "version": "1.0.44.1",
-  "versionCode": 4402,
-  "apkUrl": "https://github.com/falcao0805/Casa-em-Dia-Updates/releases/download/v1.0.44.1/Casa-em-dia-oficial.apk",
-  "sha256": "656036d02ee39d5f85f92e9312a3cdc35e220f70f1d20c06b4b2b1afbc6305f1",
+  "version": "1.0.45.1",
+  "versionCode": 4502,
+  "apkUrl": "https://github.com/falcao0805/Casa-em-Dia-Updates/releases/download/v1.0.45.1/Casa-em-dia-oficial.apk",
+  "sha256": "9e5528637a1e8b73c045a064cc346a79a7882dfe3841bf3def7ada345e656ea9",
   "mandatory": false,
   "notes": "Melhorias e correções do Casa em Dia."
 }
